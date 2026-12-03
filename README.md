@@ -81,6 +81,7 @@ REFRESH_TOKEN_SECRET=your_secret
 WHATSAPP_API_KEY=your_key
 FRONTEND_URL=http://localhost:5173
 NODE_ENV=development
+JWT = secret_json_web_token
 ```
 
 ---
